@@ -1,0 +1,3 @@
+[Pdfkit HERE](https://github.com/rjv6261/webfiles/blob/main/pdfkit.py)
+
+This is a nifty little tool to have if you come across a valid version of Pdfkit. This nice script written by a hacking group we will see here a few times. I have only tuned it to add a few more versions of compatibility. You can use this to execute commands or spawn a reverse shell, all around this is a strong script. It targets a high value CVE that allows for easy privesc.

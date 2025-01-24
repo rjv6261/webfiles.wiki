@@ -1,0 +1,3 @@
+[PhpRShell HERE](https://github.com/rjv6261/webfiles/blob/main/shell.php)
+
+This is simple as it comes. This is a very lightly modified version of pentestmonkey's huge php reverse shell spawner. I use this when the target is strong and stable enough that it can for sure handle it, and will spawn you with a pretty solid shell right out of the box. PentestMonkey also has a massive collection of tools, many developed by them.

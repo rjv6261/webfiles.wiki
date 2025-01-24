@@ -1,0 +1,3 @@
+[WebAddAdmin](https://github.com/rjv6261/webfiles/blob/main/webaddadmin.php)
+
+This one is a bit funky but you may actually find this helpful. The target had a file upload that was lightly protected, I used this script and reformatted the file to upload and when executed, will add a user to a linux machines user files. Obviously they need to have some dumb options left on but I swear you would be surprised how many people either forget or don't mess with that stuff. If you see a linux target running a webserver w/ file upload and ssh server, you should try this sucker out. I am proud of this one.

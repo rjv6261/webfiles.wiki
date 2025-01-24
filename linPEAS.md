@@ -1,0 +1,3 @@
+[linPEAS HERE](https://github.com/rjv6261/webfiles/blob/main/linpeas.sh)
+
+This is my go to automated linux vulnerability scanner. I have written and touched absolutely nothing on this. The original author is mentioned in the code and you can find this script anywhere. But HOLY. This is a treasure trove of information and has come in clutch more times than I can count. I had to include this here because it is awesome. There is also a windows version.... winPEAS

@@ -1,0 +1,4 @@
+ALL FROM RVICK.NET! FEEL FREE TO USE BUT IM NOT ADVISING IT
+
+Enjoy, 
+-Slasher (rvick)

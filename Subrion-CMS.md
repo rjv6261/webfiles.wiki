@@ -1,0 +1,3 @@
+[Subrion HERE](https://github.com/rjv6261/webfiles/blob/main/subrion.py)
+
+This is another script I wrote, while it is based on other public exploits. This one has ran great for me and I am pretty proud of it. Once you make an account under the subrion cms on a site, if they have a file upload available, supply your creds and bing bang boom, the script has uploaded its malicious PHP and when executed you will have root shell. Just don't forget to spawn the pyshell.

@@ -1,0 +1,1 @@
+# **Hi welcome to the file wiki! In this, I will explain and talk lightly about the exploits and other helpful files I have uploaded here.**
